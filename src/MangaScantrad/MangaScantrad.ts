@@ -10,7 +10,7 @@ import {
 } from '../templates/Madara/Madara'
 
 
-const DOMAIN: string = 'https://manga-scantrad.io'
+const DOMAIN: string = 'https://manga-scantrad.com'
 
 export const MangaScantradInfo: SourceInfo = {
     version: "2.1",
