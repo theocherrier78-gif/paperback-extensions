@@ -13,7 +13,7 @@ import {
 const DOMAIN: string = 'https://manga-scantrad.com'
 
 export const MangaScantradInfo: SourceInfo = {
-    version: "2.1",
+    version: "2.2",
     language: "FR",
     name: 'MangaScantrad',
     icon: 'icon.png',
